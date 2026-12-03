@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+echo bruh
+
 # get the system's DNS server
 RESOLVECTL=$(resolvectl status)
 REGEX="Current DNS Server: (([0-9]{1,3}\.){3}[0-9]{1,3})"
